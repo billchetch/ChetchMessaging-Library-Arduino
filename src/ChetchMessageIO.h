@@ -11,7 +11,7 @@ namespace Chetch{
 
         public:
             virtual void begin(void* owner = NULL){ this->owner = owner; }
-            virtual bool enqueueMessageToSend(void* sender, byte messageID, byte messageTag = 0) = 0;
+            virtual bool enqueueMessageToSend(void* sender, byte messageID, byte messageTag = 0, bool requireUniqueID = false) = 0;
             virtual bool sendMessage() = 0;
             virtual void loop() = 0;
     };
